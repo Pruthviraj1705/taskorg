@@ -1,7 +1,0 @@
-Metadata-Version: 2.4
-Name: taskorg
-Version: 0.1.0
-Summary: Local command-line task and file organizer
-Requires-Python: >=3.10
-Provides-Extra: dev
-Requires-Dist: pytest>=8; extra == "dev"
