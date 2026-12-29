@@ -1,0 +1,2 @@
+[console_scripts]
+taskorg = taskorg.cli:main

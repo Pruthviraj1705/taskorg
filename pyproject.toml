@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taskorg"
+version = "0.1.0"
+description = "Local command-line task and file organizer"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+taskorg = "taskorg.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["taskorg*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
